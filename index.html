@@ -1,0 +1,897 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星空无限影视传媒 - 影像创作与内容制作公司 | 星空无限影视传媒</title>
+<meta name="description" content="星空无限影视传媒专注于品牌影片、影视广告、纪录片与短剧内容制作，以稳定的影像工艺与创作团队，为品牌提供从策划到成片的一站式视觉内容服务。">
+<meta name="keywords" content="星空无限影视传媒,影视制作,品牌影片,影视广告,纪录片,短剧制作,视觉内容">
+<meta name="theme-color" content="#0f1b3d">
+<link rel="canonical" href="https://www.xingkongwuxian.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "星空无限影视传媒",
+  "alternateName": "星空无限",
+  "url": "https://www.xingkongwuxian.example.com/",
+  "logo": "https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=200&q=60",
+  "description": "星空无限影视传媒是一家专注品牌影片、影视广告、纪录片与短剧内容的影视制作公司。",
+  "foundingDate": "2016",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "上海"
+  },
+  "sameAs": []
+}
+</script>
+<style>
+:root{
+  --ink:#0f1b3d;
+  --ink-soft:#1e2b52;
+  --brand:#3a5bd9;
+  --brand-deep:#2a44ad;
+  --accent:#f2a43c;
+  --accent-soft:#ffd9a0;
+  --sky:#e8eefc;
+  --paper:#f6f8fd;
+  --line:#d5def0;
+  --text:#22304f;
+  --muted:#5b6987;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,27,61,.08);
+  --shadow-lg:0 20px 50px rgba(15,27,61,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",system-ui,sans-serif;
+  color:var(--text);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-deep);text-decoration:underline}
+h1,h2,h3,h4{color:var(--ink);line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.4vw,2.9rem);letter-spacing:.01em}
+h2{font-size:clamp(1.35rem,3vw,2rem)}
+h3{font-size:clamp(1.05rem,2.2vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--brand);font-weight:700;margin-bottom:.6em;
+}
+section{padding:clamp(3rem,6vw,5.5rem) 0}
+.section-head{max-width:760px;margin-bottom:2.2rem}
+.section-head p{color:var(--muted);margin:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:1rem;min-height:68px}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;color:var(--ink);font-size:1.02rem;letter-spacing:.02em;flex:0 0 auto}
+.brand:hover{text-decoration:none;color:var(--ink)}
+.brand-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#7b8ff0 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+}
+.nav-links{display:flex;gap:.25rem;margin-left:auto;list-style:none;padding:0}
+.nav-links a{
+  display:block;padding:.5rem .78rem;border-radius:10px;color:var(--ink-soft);
+  font-size:.92rem;font-weight:600;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--sky);text-decoration:none;color:var(--brand-deep)}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .6rem;cursor:pointer;color:var(--ink);
+}
+.nav-toggle span{display:block;width:22px;height:2px;background:var(--ink);margin:4px 0;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;color:#eaf0ff;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% 8%,rgba(242,164,60,.28),transparent 62%),
+    radial-gradient(700px 400px at 8% 90%,rgba(58,91,217,.5),transparent 66%),
+    linear-gradient(150deg,#0b1430,#132250 55%,#1a2c63);
+  padding:clamp(3.2rem,7vw,6rem) 0 clamp(3rem,6vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.35) 1px,transparent 1px);
+  background-size:46px 46px;opacity:.15;
+}
+.hero .wrap{position:relative;z-index:1}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;font-weight:700;
+  letter-spacing:.12em;color:var(--accent-soft);border:1px solid rgba(255,217,160,.4);
+  padding:.35rem .8rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{color:#fff;max-width:22em}
+.hero h1 em{font-style:normal;color:var(--accent-soft)}
+.hero-lead{max-width:44em;color:#c8d5f5;font-size:clamp(.98rem,1.8vw,1.1rem);margin-bottom:1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:2.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1a00}
+.btn-primary:hover{background:#ffb955;color:#2a1a00;text-decoration:none;transform:translateY(-2px);box-shadow:0 12px 26px rgba(242,164,60,.32)}
+.btn-ghost{background:transparent;color:#e9efff;border-color:rgba(233,239,255,.45)}
+.btn-ghost:hover{background:rgba(233,239,255,.12);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  border-top:1px solid rgba(233,239,255,.18);padding-top:1.6rem;margin:0;list-style:none;
+}
+.hero-stats b{display:block;font-size:clamp(1.3rem,3vw,1.9rem);color:#fff;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#a9b9e0}
+
+/* capability cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#b9c8ea}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--muted);margin:0;font-size:.94rem}
+.icon-chip{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e9effc,#dbe6fb);color:var(--brand);font-weight:800;margin-bottom:1rem;
+}
+.icon-chip.amber{background:linear-gradient(135deg,#fff2dd,#ffe2b8);color:#a56514}
+
+/* works */
+.works{background:linear-gradient(180deg,#fff,#eef3fd)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.work-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s;
+}
+.work-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.work-card figure{margin:0;position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--sky)}
+.work-card img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.work-card:hover img{transform:scale(1.05)}
+.work-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(15,27,61,.82);color:#fff;
+  font-size:.74rem;font-weight:700;letter-spacing:.06em;padding:.24rem .6rem;border-radius:6px;
+}
+.work-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.work-body h3{margin:0;font-size:1.08rem}
+.work-body p{margin:0;color:var(--muted);font-size:.92rem}
+.work-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.5rem}
+.work-meta small{color:var(--muted);font-size:.8rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .7rem;
+  font-size:.84rem;font-weight:600;color:var(--muted);cursor:pointer;transition:.2s;white-space:nowrap;
+}
+.like-btn:hover{border-color:var(--accent);color:#a56514}
+.like-btn.is-liked{background:#fff3e2;border-color:var(--accent);color:#a56514}
+.filter-note{font-size:.86rem;color:var(--muted);margin:1rem 0 0}
+
+/* process */
+.process-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.process-list li{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  position:relative;transition:.25s;box-shadow:var(--shadow);
+}
+.process-list li:hover{border-color:#b9c8ea;transform:translateY(-3px)}
+.process-list li::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.6rem;font-weight:800;color:var(--accent);display:block;margin-bottom:.4rem;line-height:1;
+}
+.process-list h3{font-size:1.05rem;margin-bottom:.35em}
+.process-list p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* about split */
+.about{background:var(--ink);color:#d7e0f7}
+.about h2,.about h3{color:#fff}
+.about .eyebrow{color:var(--accent-soft)}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.about p{color:#b9c6e6}
+.about figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.16)}
+.about-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem;padding:0;list-style:none}
+.about-stats b{display:block;color:var(--accent-soft);font-size:1.35rem}
+.about-stats span{font-size:.82rem;color:#a9b9e0}
+
+/* voices */
+.voices-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.quote{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.8rem;
+}
+.quote blockquote{margin:0;font-size:.95rem;color:var(--ink-soft)}
+.quote figcaption{font-size:.84rem;color:var(--muted);margin-top:auto}
+.quote figcaption strong{color:var(--ink)}
+
+/* insights / news */
+.news{background:linear-gradient(180deg,#eef3fd,#fff)}
+.news-list{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:120px 1fr auto;gap:1.2rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.3rem;
+  transition:.25s;box-shadow:var(--shadow);
+}
+.news-item:hover{border-color:#b9c8ea;transform:translateX(4px)}
+.news-date{font-weight:800;color:var(--brand);font-size:.9rem;letter-spacing:.04em}
+.news-item h3{margin:0 0 .25em;font-size:1.03rem}
+.news-item p{margin:0;color:var(--muted);font-size:.9rem}
+.copy-link{
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);border-radius:999px;
+  padding:.36rem .85rem;font-size:.82rem;font-weight:600;cursor:pointer;transition:.2s;white-space:nowrap;
+}
+.copy-link:hover{background:var(--sky)}
+.share-note{font-size:.85rem;color:var(--muted)}
+
+/* faq */
+.faq{max-width:900px;margin:0 auto}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;box-shadow:var(--shadow)}
+.faq-item h3{margin:0}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;cursor:pointer;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.faq-q:hover{background:var(--paper)}
+.faq-q .sign{color:var(--brand);font-weight:800;transition:transform .2s;flex:0 0 auto}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem 1rem;color:var(--muted);font-size:.93rem;display:none}
+.faq-a.is-open{display:block}
+
+/* contact */
+.contact{background:linear-gradient(160deg,#132250,#0b1430);color:#dfe7fa}
+.contact h2{color:#fff}
+.contact .eyebrow{color:var(--accent-soft)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.contact p{color:#b9c6e6}
+.contact-list{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.contact-list li{display:flex;gap:.7rem;font-size:.94rem;color:#cbd7f3}
+.contact-list strong{color:#fff;flex:0 0 auto}
+.form-card{background:#fff;border-radius:var(--radius);padding:1.5rem;color:var(--text);box-shadow:var(--shadow-lg)}
+.field{margin-bottom:.9rem}
+.field label{display:block;font-size:.86rem;font-weight:700;color:var(--ink);margin-bottom:.3rem}
+.field input,.field textarea,.field select{
+  width:100%;padding:.6rem .7rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.92rem;color:var(--ink);background:#fbfcff;
+}
+.field input:focus,.field textarea:focus,.field select:focus{
+  outline:2px solid rgba(58,91,217,.35);border-color:var(--brand);background:#fff;
+}
+.form-tip{font-size:.82rem;color:var(--muted);margin:.6rem 0 0}
+
+/* footer */
+.site-footer{background:#081026;color:#93a3c9;padding:2.6rem 0 1.6rem;font-size:.88rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;margin-bottom:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.6rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer a{color:#a9b9e0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;align-items:center;font-size:.82rem;
+}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-deep);font-size:1.1rem;font-weight:800;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:.25s;
+}
+.back-top.show{opacity:1;visibility:visible}
+.back-top:hover{background:var(--sky)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:var(--shadow-lg);
+  opacity:0;visibility:hidden;transition:.28s;z-index:90;pointer-events:none;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* media queries */
+@media (max-width:1024px){
+  .grid-3,.work-grid,.voices-grid{grid-template-columns:repeat(2,1fr)}
+  .process-list{grid-template-columns:repeat(2,1fr)}
+  .split,.contact-grid{grid-template-columns:1fr;gap:1.8rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-stats{grid-template-columns:repeat(2,1fr);gap:1.2rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+    display:none;box-shadow:var(--shadow-lg);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem .4rem;border-bottom:1px solid var(--paper)}
+  .grid-3,.grid-2,.work-grid,.voices-grid,.process-list{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr;gap:.5rem}
+  .about-stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  section{padding:2.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="星空无限影视传媒首页">
+      <span class="brand-mark" aria-hidden="true">星</span>
+      <span>星空无限影视传媒</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#services">影像服务</a></li>
+      <li><a href="#works">代表作品</a></li>
+      <li><a href="#process">制作流程</a></li>
+      <li><a href="#about">关于我们</a></li>
+      <li><a href="#insights">行业观察</a></li>
+      <li><a href="#contact">合作洽谈</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <span class="hero-badge">星空无限影视传媒 · 影像内容制作</span>
+      <h1 id="heroTitle">星空无限影视传媒：让品牌故事在光影中<em>无限生长</em></h1>
+      <p class="hero-lead">从一句话创意到一帧成片，星空无限影视传媒以策划、拍摄、后期、传播一体化的制作体系，为品牌打造可被记住的影像内容。我们相信，真正有力量的画面不靠喧哗，而靠扎实的工艺与清晰的表达。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">查看代表作品</a>
+        <a class="btn btn-ghost" href="#contact">预约项目沟通</a>
+      </div>
+      <ul class="hero-stats" aria-label="星空无限影视传媒关键数据">
+        <li><b>380+</b><span>累计交付影片项目</span></li>
+        <li><b>46</b><span>签约导演与摄影师</span></li>
+        <li><b>12</b><span>覆盖内容品类</span></li>
+        <li><b>92%</b><span>客户续约与推荐率</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">What We Do</span>
+        <h2 id="servicesTitle">影像服务：从品牌影片到短剧内容的全链路制作</h2>
+        <p>星空无限影视传媒把影视制作拆解为可被管理、被衡量、被复用的能力模块。无论是年度品牌片、产品广告、人物纪录片，还是平台短剧与短视频内容，团队都能在统一的视觉标准下高效协同。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">影</div>
+          <h3>品牌形象影片</h3>
+          <p>围绕品牌精神与发展叙事，完成主题策划、脚本分镜、实景拍摄与调色合成，适合年度发布、展会大屏与官网首屏使用。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">广</div>
+          <h3>影视广告与产品片</h3>
+          <p>以产品卖点为核心设计镜头语言，结合灯光设计与微距拍摄，呈现材质、功能与使用场景，兼顾投放规格与传播节奏。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">纪</div>
+          <h3>纪录片与人物专访</h3>
+          <p>以真实人物与真实场景为基底，用观察式镜头与深度访谈构建叙事，适用于企业纪实、城市文化与公益主题内容。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip amber" aria-hidden="true">剧</div>
+          <h3>短剧与平台内容</h3>
+          <p>从题材开发、剧本打磨到分镜排期与批量拍摄，形成可复制的短剧生产流水线，适配竖屏与横屏多版本发行。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip amber" aria-hidden="true">后</div>
+          <h3>后期与视觉包装</h3>
+          <p>剪辑、调色、声音设计、动效包装与视效修复一站完成，保证成片在不同屏幕与码率下都保持稳定的画质表现。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">传</div>
+          <h3>内容分发与运营</h3>
+          <p>结合平台特性输出多版本素材，配合封面、标题与投放节奏建议，让一支影片在不同渠道获得更长的内容生命。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" class="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Selected Works</span>
+        <h2 id="worksTitle">代表作品：不同题材，同一种影像标准</h2>
+        <p>以下为星空无限影视传媒近年交付的部分项目。点击标签可筛选类型，作品卡片中的点赞为前端互动演示，用于呈现观众反馈的状态变化。</p>
+      </div>
+      <div class="filters" role="group" aria-label="作品类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部作品</button>
+        <button class="chip" data-filter="brand" aria-pressed="false">品牌影片</button>
+        <button class="chip" data-filter="ad" aria-pressed="false">影视广告</button>
+        <button class="chip" data-filter="doc" aria-pressed="false">纪录片</button>
+        <button class="chip" data-filter="drama" aria-pressed="false">短剧内容</button>
+      </div>
+      <div class="work-grid" id="workGrid">
+        <article class="work-card" data-type="brand">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="星空无限影视传媒品牌影片拍摄现场的摄影机与灯光" loading="lazy" width="800" height="500">
+            <span class="work-tag">品牌影片</span>
+          </figure>
+          <div class="work-body">
+            <h3>《向远处生长》年度品牌片</h3>
+            <p>以四季更替为叙事线索，串联研发、生产与服务场景，呈现一家制造企业三十年的稳健成长。</p>
+            <div class="work-meta">
+              <small>片长 3′20″ · 2026</small>
+              <button class="like-btn" data-likes="186">赞 186</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-type="ad">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="影视广告拍摄中使用的专业相机与镜头设备" loading="lazy" width="800" height="500">
+            <span class="work-tag">影视广告</span>
+          </figure>
+          <div class="work-body">
+            <h3>《一束光的时间》产品广告</h3>
+            <p>围绕照明产品的光型与色温展开，用微距与高速摄影表现光线在空间中的流动与层次。</p>
+            <div class="work-meta">
+              <small>片长 45″ · 2026</small>
+              <button class="like-btn" data-likes="243">赞 243</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-type="doc">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="纪录片拍摄中的摄影师在户外取景" loading="lazy" width="800" height="500">
+            <span class="work-tag">纪录片</span>
+          </figure>
+          <div class="work-body">
+            <h3>《守灯的人》人物纪录</h3>
+            <p>记录三位夜班工作者的日常，以观察式镜头呈现城市在深夜里的另一重秩序。</p>
+            <div class="work-meta">
+              <small>片长 26′ · 2025</small>
+              <button class="like-btn" data-likes="158">赞 158</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-type="drama">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="短剧拍摄现场的灯光与摄影设备布置" loading="lazy" width="800" height="500">
+            <span class="work-tag">短剧内容</span>
+          </figure>
+          <div class="work-body">
+            <h3>《十二楼的晴天》竖屏短剧</h3>
+            <p>十二集城市生活短剧，以轻喜剧方式讲述合租公寓里的邻里故事，适配竖屏平台排播。</p>
+            <div class="work-meta">
+              <small>12 集 × 6′ · 2026</small>
+              <button class="like-btn" data-likes="312">赞 312</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-type="brand">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?auto=format&fit=crop&w=800&q=70" alt="品牌影片拍摄中的工作团队在片场协作" loading="lazy" width="800" height="500">
+            <span class="work-tag">品牌影片</span>
+          </figure>
+          <div class="work-body">
+            <h3>《城市的第二层呼吸》城市形象片</h3>
+            <p>以清晨到深夜的时间线，呈现城市公共空间中的生活细节与人文温度。</p>
+            <div class="work-meta">
+              <small>片长 4′05″ · 2025</small>
+              <button class="like-btn" data-likes="204">赞 204</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-type="ad">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=70" alt="广告片拍摄中的灯光调试与创作讨论" loading="lazy" width="800" height="500">
+            <span class="work-tag">影视广告</span>
+          </figure>
+          <div class="work-body">
+            <h3>《触感之间》材质广告</h3>
+            <p>用布光与微距还原织物的纤维质感，配合拟音设计，强化产品在画面中的可触感。</p>
+            <div class="work-meta">
+              <small>片长 30″ · 2026</small>
+              <button class="like-btn" data-likes="127">赞 127</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前展示全部 6 个项目。</p>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Production Process</span>
+        <h2 id="processTitle">制作流程：四个阶段，把不确定变成可交付</h2>
+        <p>星空无限影视传媒采用阶段评审制，每个节点都有明确的交付物与确认动作，减少反复沟通带来的时间损耗，也让预算使用更透明。</p>
+      </div>
+      <ol class="process-list">
+        <li>
+          <h3>策略与创意</h3>
+          <p>梳理传播目标与受众画像，产出创意提案、脚本大纲与视觉参考，明确影片要解决的核心沟通问题。</p>
+        </li>
+        <li>
+          <h3>筹备与勘景</h3>
+          <p>完成分镜脚本、选角、场地勘景、器材与安全方案，排出可执行的拍摄日程与预算表。</p>
+        </li>
+        <li>
+          <h3>拍摄与执行</h3>
+          <p>导演、摄影、灯光、美术与制片同步协作，按分镜计划推进，现场同步检查素材质量与备份。</p>
+        </li>
+        <li>
+          <h3>后期与交付</h3>
+          <p>粗剪、精剪、调色、声音设计与动效包装，按平台规格输出多版本成片，并提供素材归档。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about" aria-labelledby="aboutTitle">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">About Studio</span>
+        <h2 id="aboutTitle">关于星空无限影视传媒</h2>
+        <p>星空无限影视传媒成立于 2016 年，是一支以导演、摄影、后期与制片为核心的影像创作团队。我们不追求单点炫技，更在意整支影片的叙事完整与情绪落点，让每一帧画面都服务于内容本身。</p>
+        <p>团队长期服务于制造业、消费品牌、城市文化与公益机构，形成了稳定的人才协作网络与器材资源池。面对不同体量的项目，我们习惯先厘清目标，再讨论形式，避免让制作流程倒过来驱动创意。</p>
+        <ul class="about-stats">
+          <li><b>2016</b><span>团队成立年份</span></li>
+          <li><b>380+</b><span>累计交付项目</span></li>
+          <li><b>46</b><span>签约创作成员</span></li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=70" alt="星空无限影视传媒团队在户外进行影像创作取景" loading="lazy" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Client Voices</span>
+        <h2 id="voicesTitle">合作者评价：专业、稳定、可沟通</h2>
+        <p>影视制作是高度协作的工作。来自客户与合作导演的反馈，是我们持续优化流程的重要依据。</p>
+      </div>
+      <div class="voices-grid">
+        <figure class="quote">
+          <blockquote>「星空无限影视传媒在前期把问题问得很细，拍摄当天几乎不需要临时改方案，整条片子的节奏比预期更利落。」</blockquote>
+          <figcaption><strong>陈女士</strong> · 消费品牌市场负责人</figcaption>
+        </figure>
+        <figure class="quote">
+          <blockquote>「纪录片部分最考验耐心，团队连续跟拍多日没有抱怨，成片里保留了真实生活该有的呼吸感。」</blockquote>
+          <figcaption><strong>周先生</strong> · 文化机构项目主管</figcaption>
+        </figure>
+        <figure class="quote">
+          <blockquote>「短剧节奏紧、集数多，他们用分镜表和拍摄批次把进度控制得很清楚，交片时间非常稳定。」</blockquote>
+          <figcaption><strong>林女士</strong> · 内容平台制片人</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHTS -->
+  <section id="insights" class="news" aria-labelledby="insightsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Studio Notes</span>
+        <h2 id="insightsTitle">行业观察与团队动态</h2>
+        <p>关于影像制作、内容趋势与项目现场的记录，帮助合作方更了解我们的判断方式。</p>
+      </div>
+      <ul class="news-list">
+        <li class="news-item">
+          <span class="news-date">2026 / 11</span>
+          <div>
+            <h3>竖屏叙事正在重新定义镜头距离</h3>
+            <p>短剧与短视频的竖屏画幅改变了构图逻辑，人物关系更多依靠近景与视线调度完成，星空无限影视传媒在多个项目中同步调整了分镜模板。</p>
+          </div>
+          <button class="copy-link" data-copy="竖屏叙事正在重新定义镜头距离">复制链接</button>
+        </li>
+        <li class="news-item">
+          <span class="news-date">2026 / 09</span>
+          <div>
+            <h3>品牌影片的完播率，往往取决于前十秒</h3>
+            <p>我们在项目复盘中发现，开场的画面信息密度与声音设计，是影响观众是否继续观看的关键变量，而非单纯的制作预算。</p>
+          </div>
+          <button class="copy-link" data-copy="品牌影片的完播率，往往取决于前十秒">复制链接</button>
+        </li>
+        <li class="news-item">
+          <span class="news-date">2026 / 07</span>
+          <div>
+            <h3>星空无限影视传媒完成新一轮后期设备升级</h3>
+            <p>调色与声音工作室完成设备更新，支持更高规格的素材处理与多版本输出，为集中交付期提供更稳定的产能。</p>
+          </div>
+          <button class="copy-link" data-copy="星空无限影视传媒完成新一轮后期设备升级">复制链接</button>
+        </li>
+      </ul>
+      <p class="share-note">点击「复制链接」可获取该条内容的分享地址，复制结果会在页面底部提示。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap faq">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>以下是合作方在项目启动前最常提出的问题，若仍有疑问，欢迎直接联系我们。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>
+          <button class="faq-q" aria-expanded="false">一支品牌影片的常规周期是多久？<span class="sign" aria-hidden="true">+</span></button>
+        </h3>
+        <div class="faq-a">
+          <p>从创意确认到成片交付，常规品牌影片约需 4 至 6 周，具体取决于拍摄场地、演员协调与后期复杂度。若涉及多地拍摄或大量视效，周期会相应延长。</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <h3>
+          <button class="faq-q" aria-expanded="false">是否可以只委托拍摄，创意由客户提供？<span class="sign" aria-hidden="true">+</span></button>
+        </h3>
+        <div class="faq-a">
+          <p>可以。星空无限影视传媒支持纯制作承接，也支持从策略到成片的全案服务。若客户已有脚本与分镜，我们会在开拍前做一次执行可行性评估。</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <h3>
+          <button class="faq-q" aria-expanded="false">短剧项目如何控制单集成本？<span class="sign" aria-hidden="true">+</span></button>
+        </h3>
+        <div class="faq-a">
+          <p>我们通过集中场景、复用布景与批量排期来降低单集成本，同时在剧本阶段控制转场与特效比例，让预算更多留在演员与画质上。</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <h3>
+          <button class="faq-q" aria-expanded="false">成片素材的版权如何归属？<span class="sign" aria-hidden="true">+</span></button>
+        </h3>
+        <div class="faq-a">
+          <p>在合同约定范围内，成片使用权归客户所有，团队保留作品展示与案例收录的权利。涉及第三方音乐、字体与素材的授权，会在交付时一并说明。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2 id="contactTitle">合作洽谈</h2>
+        <p>告诉我们你的项目背景与传播目标，星空无限影视传媒会在两个工作日内回复初步建议与可行排期。</p>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <ul class="contact-list">
+            <li><strong>邮箱</strong><span>hello@xingkongwuxian.example.com</span></li>
+            <li><strong>电话</strong><span>021-6xxx 8xxx（工作日 10:00–18:00）</span></li>
+            <li><strong>地址</strong><span>上海市杨浦区影像创意园 3 号楼</span></li>
+            <li><strong>合作</strong><span>品牌影片 / 影视广告 / 纪录片 / 短剧内容</span></li>
+          </ul>
+          <p style="margin-top:1.2rem">我们更愿意把合作当作一次共同创作：先理解你要表达什么，再决定用怎样的镜头去表达。</p>
+        </div>
+        <form class="form-card" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">联系人</label>
+            <input id="name" name="name" type="text" placeholder="怎么称呼您" autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="type">项目类型</label>
+            <select id="type" name="type">
+              <option>品牌形象影片</option>
+              <option>影视广告与产品片</option>
+              <option>纪录片与人物专访</option>
+              <option>短剧与平台内容</option>
+              <option>后期与视觉包装</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">项目简述</label>
+            <textarea id="message" name="message" rows="4" placeholder="简单描述项目背景、目标与期望时间"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交需求</button>
+          <p class="form-tip">提交后我们会通过你留下的方式联系，本页面表单为前端演示。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>星空无限影视传媒</h4>
+        <p>以影像记录真实，以内容连接品牌。星空无限影视传媒持续在影视制作、纪录片与短剧内容方向投入创作。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#services">影像服务</a></li>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="#contact">合作洽谈</a></li>
+          <li><a href="mailto:hello@xingkongwuxian.example.com">hello@xingkongwuxian.example.com</a></li>
+          <li>上海市杨浦区影像创意园 3 号楼</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 星空无限影视传媒 · 保留所有权利</span>
+      <span>影像制作 · 品牌影片 · 纪录片 · 短剧内容</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 作品筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.work-card');
+  var filterNote = document.getElementById('filterNote');
+  var typeName = {all:'全部', brand:'品牌影片', ad:'影视广告', doc:'纪录片', drama:'短剧内容'};
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var count = 0;
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-type') === f);
+        card.style.display = show ? '' : 'none';
+        if(show) count++;
+      });
+      filterNote.textContent = '当前展示' + typeName[f] + '作品 ' + count + ' 个。';
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var liked = btn.classList.toggle('is-liked');
+      btn.textContent = liked ? '已赞 ' + (base + 1) : '赞 ' + base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 Toast */
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-copy') || '星空无限影视传媒';
+      var url = window.location.origin + window.location.pathname + '#insights';
+      var text = title + ' - ' + url;
+      function done(){
+        btn.textContent = '已复制';
+        toast('链接已复制到剪贴板');
+        setTimeout(function(){ btn.textContent = '复制链接'; }, 1800);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){
+          fallbackCopy(text); done();
+        });
+      }else{
+        fallbackCopy(text); done();
+      }
+    });
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = q.parentElement.nextElementSibling;
+      if(panel) panel.classList.toggle('is-open', !expanded);
+    });
+  });
+
+  /* 表单前端反馈 */
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var msg = document.getElementById('message').value.trim();
+    if(!name){ toast('请填写联系人姓名'); document.getElementById('name').focus(); return; }
+    if(!msg){ toast('请简单描述项目需求'); document.getElementById('message').focus(); return; }
+    form.reset();
+    toast('需求已提交，我们会尽快联系你');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
